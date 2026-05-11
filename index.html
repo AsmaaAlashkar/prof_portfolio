@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asmaa Alashkar — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=DM+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Progress Bar -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Background blobs -->
+  <div class="hero-blobs" aria-hidden="true">
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#hero" class="nav-logo">Asmaa<span>.</span></a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+  </nav>
+
+  <!-- HERO -->
+  <div id="hero" style="position:relative;z-index:1;">
+    <div class="hero-tag">Available for opportunities</div>
+    <h1>
+      <span class="line1">Asmaa</span>
+      <span class="grad">Alashkar</span>
+    </h1>
+    <p class="hero-sub">
+      Full-Stack Software Engineer crafting elegant, scalable web solutions with <strong
+        style="color:var(--text);font-weight:500;">.NET Core</strong> & <strong
+        style="color:var(--text);font-weight:500;">Angular</strong>. 2+ years shipping across banking, healthcare &
+      e-commerce.
+    </p>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn btn-primary">Get in touch ↗</a>
+      <a href="#projects" class="btn btn-ghost">View projects</a>
+      <a href="Asmaa-Alashkar-Software-Engineer.pdf" class="btn btn-ghost" target="_blank">Download CV</a>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-label">01 — About</div>
+    <h2>Building the web,<br />one component at a time.</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm a full-stack engineer specializing in <strong>.NET Core</strong> and <strong>Angular</strong>, with a
+          passion for building clean, performant applications that solve real problems.</p>
+        <p>My journey spans across <strong>banking systems</strong> (letters of credit & trade finance),
+          <strong>healthcare</strong> (radiology inspection platforms), and <strong>e-commerce</strong> — always
+          bringing clean architecture and scalable thinking to every project.
+        </p>
+        <p>Beyond coding, I'm a mentor at heart — having taught <strong>30+ students</strong> at ITI, covering HTML,
+          CSS, JavaScript, and Unit Testing with real-world labs and hands-on debugging sessions.</p>
+        <p>Currently leveling up: <strong>Oracle Cloud Infrastructure</strong> certified, <strong>IBM AI
+            Fundamentals</strong> completed, and always learning.</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card">
+          <div class="stat-num">2+</div>
+          <div class="stat-label">Years of experience</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">30+</div>
+          <div class="stat-label">Students mentored</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Industry domains</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">20+</div>
+          <div class="stat-label">API endpoints shipped</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label">02 — Skills</div>
+    <h2>My technical toolkit.</h2>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <div class="skill-cat-head">
+          <div class="skill-icon">⚡</div>
+          <div class="skill-cat-name">Languages</div>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">C#</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">SQL</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-cat-head">
+          <div class="skill-icon">🎨</div>
+          <div class="skill-cat-name">Front-End</div>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">Angular</span>
+          <span class="tag">React</span>
+          <span class="tag">Angular Material</span>
+          <span class="tag">PrimeNG</span>
+          <span class="tag">Tailwind CSS</span>
+          <span class="tag">Bootstrap</span>
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-cat-head">
+          <div class="skill-icon">🔧</div>
+          <div class="skill-cat-name">Back-End</div>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">.NET Core</span>
+          <span class="tag">ASP.NET Core API</span>
+          <span class="tag">Entity Framework</span>
+          <span class="tag">LINQ</span>
+          <span class="tag">Node.js</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-cat-head">
+          <div class="skill-icon">🗄️</div>
+          <div class="skill-cat-name">Databases</div>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">SQL Server</span>
+          <span class="tag">MongoDB</span>
+          <span class="tag">Oracle</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-cat-head">
+          <div class="skill-icon">☁️</div>
+          <div class="skill-cat-name">DevOps & Cloud</div>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">Azure</span>
+          <span class="tag">AWS</span>
+          <span class="tag">Docker</span>
+          <span class="tag">Git</span>
+          <span class="tag">Hangfire</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-cat-head">
+          <div class="skill-icon">📐</div>
+          <div class="skill-cat-name">Practices</div>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">SOLID</span>
+          <span class="tag">Design Patterns</span>
+          <span class="tag">Onion Architecture</span>
+          <span class="tag">RESTful APIs</span>
+          <span class="tag">Unit Testing</span>
+          <span class="tag">Agile / Scrum</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-label">03 — Experience</div>
+    <h2>Where I've made an impact.</h2>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-date">Jan 2025 — Present<br /><span
+            style="color:var(--accent2);font-size:0.7rem;">Current</span></div>
+        <div class="timeline-content">
+          <div class="timeline-role">Technical Consultant</div>
+          <div class="timeline-company">🏦 RAYA International Services · 6th of October, Egypt</div>
+          <ul class="timeline-bullets">
+            <li>Built 10+ reusable Angular components for banking/trade-finance (letters of credit & guarantees)</li>
+            <li>Improved page load time by ~35% through lazy loading & optimized HTTP calls</li>
+            <li>Collaborated on data contracts & feature planning with backend teams; participated in code reviews</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">Mar 2024 — Present</div>
+        <div class="timeline-content">
+          <div class="timeline-role">Part-Time External Instructor</div>
+          <div class="timeline-company">🎓 Information Technology Institute (ITI) · Remote</div>
+          <ul class="timeline-bullets">
+            <li>Delivered lectures & hands-on labs for 30+ students: HTML, CSS, JavaScript, Unit Testing</li>
+            <li>Designed assignments, supervised labs, ran real-time debugging & individual mentorship sessions</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">Jun 2024 — Jan 2025</div>
+        <div class="timeline-content">
+          <div class="timeline-role">Software Engineer</div>
+          <div class="timeline-company">🏥 ALMOSTAKBAL TECHNOLOGY · Cairo, Egypt</div>
+          <ul class="timeline-bullets">
+            <li>Developed dynamic standards management system for the Radiology Directorate — 50+ form types</li>
+            <li>Implemented RFID-integrated inventory system, reducing manual tracking errors by ~60%</li>
+            <li>Improved API performance by optimizing database queries</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">Feb 2024 — Jun 2024</div>
+        <div class="timeline-content">
+          <div class="timeline-role">Teaching Assistant</div>
+          <div class="timeline-company">🏛 AIET · Alexandria, Egypt</div>
+          <ul class="timeline-bullets">
+            <li>Assisted courses in OS, Image Processing & Computer Graphics; supervised 20+ student projects</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">Oct 2023 — Dec 2023</div>
+        <div class="timeline-content">
+          <div class="timeline-role">Backend Developer Intern (.NET)</div>
+          <div class="timeline-company">💼 Algoriza · Giza, Egypt</div>
+          <ul class="timeline-bullets">
+            <li>Built 20+ RESTful API endpoints with C#, SQL Server, Entity Framework across 2 modules</li>
+            <li>Applied SOLID principles and onion architecture throughout</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-label">04 — Projects</div>
+    <h2>Things I've built.</h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-num">01 / ITI Graduation</div>
+        <div class="project-name">Home Food Delivery — Khaltabita</div>
+        <div class="project-desc">Full-stack food delivery platform with complete checkout UI, database integration, and
+          role-based access for 3 user types (customer, restaurant, admin).</div>
+        <div class="project-stack">
+          <span class="stack-tag">Angular</span>
+          <span class="stack-tag">ASP.NET Web API</span>
+          <span class="stack-tag">SQL Server</span>
+          <span class="stack-tag">Role-Based Auth</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-num">02 / E-Commerce</div>
+        <div class="project-name">E-Commerce Store Web App</div>
+        <div class="project-desc">Full-featured e-commerce platform with role-based authentication and a product
+          management dashboard handling 100+ items with real-time state management.</div>
+        <div class="project-stack">
+          <span class="stack-tag">Angular</span>
+          <span class="stack-tag">Tailwind CSS</span>
+          <span class="stack-tag">Angular Material</span>
+          <span class="stack-tag">Auth Guards</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-num">03 / Healthcare</div>
+        <div class="project-name">Radiology Inspection Standards</div>
+        <div class="project-desc">Dynamic form engine for hospital inspection standards used by the Radiology
+          Directorate — supporting 50+ form types with server-side validation and nested data structures.</div>
+        <div class="project-stack">
+          <span class="stack-tag">Angular</span>
+          <span class="stack-tag">.NET Core API</span>
+          <span class="stack-tag">Dynamic Forms</span>
+          <span class="stack-tag">RFID</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CERTS -->
+  <section id="certs">
+    <div class="section-label">05 — Certifications</div>
+    <h2>Continuous learning.</h2>
+    <div class="certs-grid">
+      <div class="cert-card">
+        <div class="cert-icon">🏅</div>
+        <div>
+          <div class="cert-name">Oracle Cloud Infrastructure 2025 — AI Foundations Associate</div>
+          <div class="cert-org">Oracle · 2025</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">🤖</div>
+        <div>
+          <div class="cert-name">IBM Artificial Intelligence Fundamentals with Capstone</div>
+          <div class="cert-org">IBM · Jan 2026</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">🌐</div>
+        <div>
+          <div class="cert-name">McKinsey Forward Program</div>
+          <div class="cert-org">McKinsey.org · Dec 2025</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">📜</div>
+        <div>
+          <div class="cert-name">ITI 9-Month Professional Web Development & BI Diploma</div>
+          <div class="cert-org">Information Technology Institute</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">💻</div>
+        <div>
+          <div class="cert-name">Algoriza .NET Internship Certificate</div>
+          <div class="cert-org">Algoriza · 2023</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">🎓</div>
+        <div>
+          <div class="cert-name">Udacity Challenger Certificate — EgyptFwd</div>
+          <div class="cert-org">Udacity × EgyptFwd</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label">06 — Contact</div>
+    <div class="contact-wrapper">
+      <div>
+        <div class="contact-heading">Let's build<br />something great.</div>
+        <p class="contact-sub" style="margin-top:1rem;">Open to new opportunities, collaborations, or just a great
+          conversation about technology.</p>
+        <div style="margin-top:2rem;display:flex;gap:0.75rem;flex-wrap:wrap;">
+          <span
+            style="font-family:var(--font-mono);font-size:0.75rem;color:var(--accent2);background:var(--glow2);border:1px solid rgba(93,230,200,0.2);padding:0.35rem 0.85rem;border-radius:100px;">Arabic
+            — Native</span>
+          <span
+            style="font-family:var(--font-mono);font-size:0.75rem;color:var(--accent2);background:var(--glow2);border:1px solid rgba(93,230,200,0.2);padding:0.35rem 0.85rem;border-radius:100px;">English
+            — Conversational</span>
+        </div>
+      </div>
+      <div class="contact-links">
+        <a class="contact-link" href="mailto:AsmaaAlashkar00@gmail.com">
+          <div class="contact-link-icon">✉️</div>
+          <div class="contact-link-text">
+            <div class="contact-link-label">Email</div>
+            <div class="contact-link-value">AsmaaAlashkar00@gmail.com</div>
+          </div>
+        </a>
+        <a class="contact-link" href="tel:01027505730">
+          <div class="contact-link-icon">📱</div>
+          <div class="contact-link-text">
+            <div class="contact-link-label">Phone</div>
+            <div class="contact-link-value">01027505730</div>
+          </div>
+        </a>
+        <a class="contact-link" href="https://www.linkedin.com/in/asmaa-alashkar" target="_blank">
+          <div class="contact-link-icon">💼</div>
+          <div class="contact-link-text">
+            <div class="contact-link-label">LinkedIn</div>
+            <div class="contact-link-value">linkedin.com/in/asmaa-alashkar</div>
+          </div>
+        </a>
+        <a class="contact-link" href="https://github.com/AsmaaAlashkar" target="_blank">
+          <div class="contact-link-icon">🐙</div>
+          <div class="contact-link-text">
+            <div class="contact-link-label">GitHub</div>
+            <div class="contact-link-value">github.com/AsmaaAlashkar</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    Designed & built by <span>Asmaa Alashkar</span> · 2025 · All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
